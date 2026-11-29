@@ -1,0 +1,13 @@
+# Archivos temporales y respaldos de SketchUp
+*.skb
+*.tmp
+*.log
+
+# Sistema operativo (Windows / macOS)
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editores / IDE
+.vscode/
+.idea/

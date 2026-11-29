@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Insertar Componente Bônuit</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f4f6f9;
+      color: #0f172a;
+      padding: 20px 22px;
+      user-select: none;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    .header h1 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 20px 16px 16px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+    .card:hover {
+      border-color: #d97706;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(15, 23, 42, 0.09);
+    }
+    .card.card-conector:hover {
+      border-color: #0284c7;
+    }
+    .icon-wrap {
+      width: 84px;
+      height: 84px;
+      border-radius: 14px;
+      background: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+      border: 1px solid #e2e8f0;
+    }
+    .card h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 14px;
+    }
+    .btn {
+      width: 100%;
+      padding: 9px 14px;
+      border: none;
+      border-radius: 7px;
+      background: #0f172a;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .card:hover .btn-perfil {
+      background: #d97706;
+    }
+    .card.card-conector:hover .btn-conector {
+      background: #0284c7;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Sistema Modular Bônuit Cubocon</h1>
+  </div>
+
+  <div class="cards">
+    <!-- TARJETA PERFIL -->
+    <div class="card" onclick="elegir('perfil')">
+      <div class="icon-wrap">
+        <svg width="60" height="60" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="10,24 38,8 54,16 26,32" fill="#e2e8f0" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+          <polygon points="26,32 54,16 54,36 26,52" fill="#cbd5e1" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+          <polygon points="10,24 26,32 26,52 10,44" fill="#334155" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+          <polygon points="13.5,29.5 22.5,34 22.5,46.5 13.5,42" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4" stroke-linejoin="round"/>
+          <line x1="10" y1="20" x2="38" y2="4" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h2>Perfil</h2>
+      <button class="btn btn-perfil" type="button">Insertar Perfil</button>
+    </div>
+
+    <!-- TARJETA CONECTOR -->
+    <div class="card card-conector" onclick="elegir('conector')">
+      <div class="icon-wrap">
+        <!-- SVG Isométrico Exacto CUBOCON3 (Cubo central + 3 espigas 15.8mm) -->
+        <svg width="62" height="62" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Espiga +Z -->
+          <polygon points="32.0,7.1 22.1,12.8 32.0,18.5 41.9,12.8" fill="#64748b" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+          <polygon points="22.1,30.8 32.0,36.5 32.0,18.5 22.1,12.8" fill="#334155" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+          <polygon points="41.9,30.8 32.0,36.5 32.0,18.5 41.9,12.8" fill="#1e293b" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+          <!-- Cubo Central 20x20x20 -->
+          <polygon points="32.0,23.6 19.5,30.8 32.0,38.0 44.5,30.8" fill="#475569" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+          <polygon points="19.5,45.2 32.0,52.4 32.0,38.0 19.5,30.8" fill="#1e293b" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+          <polygon points="44.5,45.2 32.0,52.4 32.0,38.0 44.5,30.8" fill="#0f172a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+          <!-- Espiga +X -->
+          <polygon points="20.8,33.1 5.3,42.1 15.1,47.8 30.7,38.8" fill="#64748b" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+          <polygon points="5.3,53.4 15.1,59.1 15.1,47.8 5.3,42.1" fill="#334155" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+          <polygon points="30.7,50.1 15.1,59.1 15.1,47.8 30.7,38.8" fill="#1e293b" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+          <!-- Espiga +Y -->
+          <polygon points="43.2,33.1 33.3,38.8 48.9,47.8 58.7,42.1" fill="#64748b" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+          <polygon points="33.3,50.1 48.9,59.1 48.9,47.8 33.3,38.8" fill="#334155" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+          <polygon points="58.7,53.4 48.9,59.1 48.9,47.8 58.7,42.1" fill="#1e293b" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h2>Conector</h2>
+      <button class="btn btn-conector" type="button">Insertar Conector</button>
+    </div>
+  </div>
+
+  <script>
+    function elegir(tipo) {
+      if (window.sketchup && window.sketchup.insertar_componente) {
+        window.sketchup.insertar_componente(tipo);
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,612 @@
+========================================
+FILE: Referencias\CUBOCON1.pdf
+--- PAGE 1 ---
+Aluminio
+Fecha de elaboración
+Fecha de revisión
+REF CUBOCON1
+Espesor paredes 
+principales
+Medida tolerancia
+Altura visible en ensamble
+Ancho Total
+Altura Total
+Material
+Unidad de empaque
+Profundidad inserto
+Unidad empaque 
+caja master
+15.8 0.23
+70 0.30
+20 0.23
+25 0.23
+20 0.23
+1 Und.
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Suministro: 1 Unidad
+      
+3
+4
+3
+5
+2
+1
+18 06 20
+Medidas mm
+ 50 Und.
+Conector cubo modular 2 vias.
+Tipo de acabado Negro mate
+5
+1
+2
+4
+Plástico Policarbonato
+5
+06 10 20
+--- PAGE 2 ---
+OBSERVACIONES
+Aluminio
+Fecha de elaboración
+REF CUBOCON1
+18 06 20
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Este conector me permite realizar unión de dos per/f_iles en una misma dirección, se recomienda instalar cuando la 
+estructura o mueble tenga un largo mayor a los 1.20 mts.
+Para su instalación se debe realizar una perforación al conector a 18mm de la base del conector hacia dentro. 
+El montaje se realiza con tornillo 10x3/4" punta broca auto perforante (no incluidos en el suministro), con este
+tornillo el cliente no debe utilizar brocas ni avellanador, el tornillo realiza este trabajo.
+Estos tornillos vienen por paquetes de 30 (Ref. FTCUBO1034-30) y de 50 (Ref. FTCUBO1034-50) unidades
+Fecha de revisión 06 10 20
+
+========================================
+FILE: Referencias\CUBOCON10.pdf
+--- PAGE 1 ---
+Aluminio
+Fecha de elaboración
+REF CUBOCON10
+Espesor paredes 
+principales
+Medida tolerancia
+Altura visible en ensamble
+Ancho Total
+Altura Total
+Material
+Unidad de empaque
+Profundidad inserto
+Unidad empaque 
+caja master
+15.8 0.23
+35 0.30
+20 0.23
+25 0.23
+20 0.23
+1 Und.
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Suministro: 1 Unidad
+      
+4
+3
+5
+2
+1
+18 06 20
+Medidas mm
+ 50 Und.
+Conector cubo modular Pata nivelador
+Tipo de acabado Negro mate
+Plástico Policarbonato
+1
+2
+3
+4 5
+Fecha de revisión 06 10 20
+--- PAGE 2 ---
+OBSERVACIONES
+Aluminio
+Fecha de elaboración
+REF CUBOCON10
+18 06 20
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+El conector pata nivelador puede servir en la estructura como tapón para terminar el ensamble del mueble en la
+parte inferior para evitar rayar el piso.
+Cuando tenemos pisos desnivelados este tapón trae una rosca interna de 5/16” en la cual se puede instalar niveladores
+que tengan esta rosca.
+Para su instalación se debe realizar una perforación al conector a 18mm de la base del conector hacia dentro. 
+El montaje se realiza con tornillo 10x3/4" punta broca auto perforante (no incluidos en el suministro), con este 
+tornillo el cliente no debe utilizar brocas ni avellanador, el tornillo realiza este trabajo.
+Estos tornillos vienen por paquetes de 30 (Ref. FTCUBO1034-30) y de 50 (Ref. FTCUBO1034-50) unidades.
+Fecha de revisión 06 10 20
+
+========================================
+FILE: Referencias\CUBOCON2.pdf
+--- PAGE 1 ---
+Aluminio
+Fecha de elaboración
+REF CUBOCON2
+Espesor paredes 
+principales
+Medida tolerancia
+Altura visible en ensamble
+Ancho Total
+Altura Total
+Material
+Unidad de empaque
+Profundidad inserto
+Unidad empaque 
+caja master
+15.8 0.23
+55 0.30
+20 0.23
+25 0.23
+20 0.23
+1 Und.
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Suministro: 1 Unidad
+      
+3
+4
+3
+5
+2
+1
+18 06 20
+Medidas mm
+ 50 Und.
+Conector cubo  modular en L. 2 vias.
+Tipo de acabado Negro mate
+5
+1
+2
+4
+Plástico Policarbonato
+Fecha de revisión 06 10 20
+--- PAGE 2 ---
+OBSERVACIONES
+Aluminio
+Fecha de elaboración
+REF CUBOCON2
+18 06 20
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Este conector permite realizar unión de dos per/f_iles en forma de “L ” , es uno de los conectores más utilizados ya que 
+está presente en la mayoría de diseños de muebles en cubos.
+Para su instalación se debe realizar una perforación al conector a 18mm de la base del conector hacia dentro. 
+El montaje se realiza con tornillo 10x3/4" punta broca auto perforante (no incluidos en el suministro), con este 
+tornillo el cliente no debe utilizar brocas ni avellanador, el tornillo realiza este trabajo.
+Estos tornillos vienen por paquetes de 30 (Ref. FTCUBO1034-30) y de 50 (Ref. FTCUBO1034-50) unidades.
+Fecha de revisión 06 10 20
+========================================
+FILE: Referencias\CUBOCON3.pdf
+--- PAGE 1 ---
+Aluminio
+Fecha de elaboración
+REF CUBOCON3
+Espesor paredes 
+principales
+Medida tolerancia
+Altura visible en ensamble
+Ancho Total
+Altura Total
+Material
+Unidad de empaque
+Profundidad inserto
+Unidad empaque 
+caja master
+15.8 0.23
+55 0.30
+20 0.23
+25 0.23
+20 0.23
+1 Und.
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Suministro: 1 Unidad
+      
+3
+4
+3
+5
+2
+1
+18 06 20
+Medidas mm
+ 50 Und.
+Conector cubo modular 3 vias.
+Tipo de acabado Negro mate
+5
+1
+2
+4
+Plástico Policarbonato
+Fecha de revisión 06 10 20
+--- PAGE 2 ---
+OBSERVACIONES
+Aluminio
+Fecha de elaboración
+REF CUBOCON3
+18 06 20
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Este conector me permite realizar unión de tres per/f_iles dos de ellos envía vertical y uno en vía horizontal, es uno 
+de los conectores más utilizados ya que está presente en la mayoría de diseños de muebles en cubos.
+Para su instalación se debe realizar una perforación al conector a 18mm de la base del conector hacia dentro. 
+El montaje se realiza con tornillo 10x3/4" punta broca auto perforante (no incluidos en el suministro), con este 
+tornillo el cliente no debe utilizar brocas ni avellanador, el tornillo realiza este trabajo.
+Estos tornillos vienen por paquetes de 30 (Ref. FTCUBO1034-30) y de 50 (Ref. FTCUBO1034-50) unidades.
+Fecha de revisión 06 10 20
+
+========================================
+FILE: Referencias\CUBOCON4.pdf
+--- PAGE 1 ---
+Aluminio
+Fecha de elaboración
+REF CUBOCON4
+Espesor paredes 
+principales
+Medida tolerancia
+Altura visible en ensamble
+Ancho Total
+Altura Total
+Material
+Unidad de empaque
+Profundidad inserto
+Unidad empaque 
+caja master
+15.8 0.23
+70 0.30
+20 0.23
+25 0.23
+20 0.23
+1 Und.
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Suministro: 1 Unidad
+      
+3 4
+3
+5
+2
+1
+18 06 20
+Medidas mm
+ 50 Und.
+Conector cubo modular 4 vias.
+Tipo de acabado Negro mate
+5
+1
+2
+4
+Plástico Policarbonato
+Fecha de revisión 06 10 20
+--- PAGE 2 ---
+OBSERVACIONES
+Aluminio
+Fecha de elaboración
+REF CUBOCON4
+18 06 20
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Este conector me permite realizar unión de cuatro per/f_iles dos de ellos envía vertical y dos en vía horizontal, 
+es uno de los conectores más utilizados ya que está presente en la mayoría de diseños de muebles en cubos. 
+Para su instalación se debe realizar una perforación al conector a 18mm de la base del conector hacia dentro. 
+El montaje se realiza con tornillo 10x3/4" punta broca auto perforante (no incluidos en el suministro), con este 
+tornillo el cliente no debe utilizar brocas ni avellanador, el tornillo realiza este trabajo.
+Estos tornillos vienen por paquetes de 30 (Ref. FTCUBO1034-30) y de 50 (Ref. FTCUBO1034-50) unidades.
+Fecha de revisión 06 10 20
+
+========================================
+FILE: Referencias\CUBOCON8.pdf
+--- PAGE 1 ---
+Aluminio
+Fecha de elaboración
+REF CUBOCON8
+Espesor paredes 
+principales
+Medida tolerancia
+Altura visible en ensamble
+Ancho Total
+Altura Total
+Material
+Unidad de empaque
+Profundidad inserto
+Unidad empaque 
+caja master
+15.8 0.23
+70 0.30
+20 0.23
+25 0.23
+20 0.23
+1 Und.
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Suministro: 1 Unidad
+      
+4
+3
+5
+2
+1
+18 06 20
+Medidas mm
+ 50 Und.
+Conector cubo modular en cruz vertical.
+Tipo de acabado Negro mate
+Plástico Policarbonato
+1
+2
+3
+4
+5
+Fecha de revisión 06 10 20
+--- PAGE 2 ---
+OBSERVACIONES
+Aluminio
+Fecha de elaboración
+REF CUBOCON8
+18 06 20
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Este conector me permite realizar unión de cuatro per/f_iles dos de ellos en el eje “X” , dos en el eje “Y” , este conector
+me permite tener más de un cubo en el mueble. Este conector realiza forma de cruz en el mueble y se puede utilizar 
+la cruz horizontal o vertical. 
+Para su instalación se debe realizar una perforación al conector a 18mm de la base del conector hacia dentro.
+ 
+El montaje se realiza con tornillo 10x3/4" punta broca auto perforante (no incluidos en el suministro), con este
+tornillo el cliente no debe utilizar brocas ni avellanador, el tornillo realiza este trabajo.
+Estos tornillos vienen por paquetes de 30 (Ref. FTCUBO1034-30) y de 50 (Ref. FTCUBO1034-50) unidades.
+Fecha de revisión 06 10 20
+
+========================================
+FILE: Referencias\PERALM110.pdf
+--- PAGE 1 ---
+Aluminio
+Fecha de elaboración
+REF PERALM110
+Espesor paredes 
+principales
+Medida tolerancia
+Ancho interno
+Ancho Total
+Altura Total
+Largo Interno
+Unidad de empaque
+Altura interna
+Tipo de acabado
+1.95 0.15
+20 0.23
+20 0.23
+16.10 0.23
+16.10 0.23
+3050 0.5
+10
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Suministro: 1 Unidad
+Este perfil en la estructura es el principal que 
+realizar las conexiones y uniones con los
+perfiles de soporte de tableros y soportes 
+de los vidrios.
+Sus medias internas de 16mm x 16mm son 
+perfectas para ensamblar con las 10 clases
+de conectores multidireccionales que están
+desarrollados para este sistema.
+Acabado en pintura negra electrostática en 
+polvo de 80 micras lo hace resistente a los
+rayones, este acabado es la tendencia a nivel
+mundial.
+Se debe almacenar de forma vertical, evitan-
+do que las caras se rocen entre sí. 
+OBSERVACIONES
+42
+3
+1
+4
+3
+5
+2
+1
+03 06 20
+Medidas mm
+Negro mate 
+satinado  80µ
+Perfil cubo modular principal
+Aleación 6063
+5
+Fecha de revisión 30 10 20
+--- PAGE 2 ---
+Aluminio
+Fecha de elaboración
+REF PERALM110
+03 06 20
+Fecha de revisión 30 10 20
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Fijación por medio de conectores multidireccionales, realizar perforación al perfil de 4mm de
+diámetro a 18mm de la punta del perfil hacia dentro. Esta perforación se debe realizar a los
+extremos del perfil a conectar, por lo tanto es necesario sujetar el perfil por cada vía que tenga 
+el mueble.
+Se debe instalar un conector cada 1.20m en el mueble, para mejorar su estructura.
+Si no se desea utilizar tornillos para la fijación del conector y el perfil se puede utilizar el pegante
+en poliuretano PU montaje, se debe dejar curar el pegante 12 horas (Tener presente que la
+estructura no se puede desarmar después de pegada con el PU montaje). Esta aplicación es 
+para muebles que van soportados al piso y no superan 1.20m de alto.
+Fijación al techo: Para realizar el anclaje del perfil al techo se debe realizar perforaciones al 
+perfil que pega al techo de 12mm de diámetro e insertar un chazo metálico al techo de
+M10x50mm, cada 30 cm. Si el techo es en drywall el chazo debe ir anclado a la estructura 
+metálica del drywall o haber instalado un listón de madera o metálico interno en la estructura 
+del drywall.
+Fijación a la pared: Se debe realizar por medio del conector ref.Cubocon11, cuando se 
+requiere hacer estructuras retiradas de la pared como mínimo 5cm. El chazo 5/16" se debe
+ensamblar en la pared y la barra cuadrada de aluminio se debe anclar instalando el tornillo
+M10 de 3".
+Otra opción de anclaje a la pared es por medio de chazo metálico expandible M10x50mm,
+se debe distribuir cada 60cm.
+Si la pared es en drywall debe llevar un refuerzo interno para poderlo instalar. 
+Fijación al piso: Cuando el mueble va soportado en el piso y lleve el conector ref.Cubocon9 
+se recomienda dejar retirado de la pared a la estructura 20cm, y realizar anclaje a la pared en
+la parte superior por medio de chazos o con el cubocon11.
+Otra opción de anclaje al piso se puede realizar por medio de chazo metálico expandible 
+M10x50mm, instalados cada 60cm.
+RECOMENDACIONES DE INSTALACIÓN
+========================================
+FILE: Referencias\PERALM111.pdf
+--- PAGE 1 ---
+Aluminio
+Fecha de elaboración
+REF PERALM111
+Espesor paredes 
+principales
+Medida tolerancia
+Ancho interno
+Ancho Total
+Altura Total
+Altura Pestaña sujeción
+Aleación 
+Altura interna
+Tipo de acabado
+1.95 0.15
+25 0.23
+20 0.23
+16.10 0.23
+16.10 0.23
+5 0.23
+6063
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Suministro: 1 Unidad
+Este perfil tiene una pestaña que sobresale del 
+perfil cuadrado 5mm, que es la indicada para
+soportar el aglomerado de espesor de 15mm o
+18mm.
+Sus medias internas de 16mm x 16mm son per-
+fectas para ensamblar con las 10 clases de 
+conectores multidireccionales que están desa-
+rrollados para este sistema.
+Acabado en pintura negra electrostática en 
+polvo de 80 micras lo hace resistente a los 
+rayones, este acabado es la tendencia a nivel 
+mundial.
+Se debe almacenar de forma vertical, evitando
+que las caras se rocen entre sí.        
+OBSERVACIONES
+6
+2
+3
+1
+4
+3
+5
+2
+1
+03 06 20
+Medidas mm
+Negro mate 
+satinado  80µ
+Perfil cubo modular soporte tablero.
+Largo total 3050
+5
+4
+6
+0.5
+Fecha de revisión 30 10 20
+--- PAGE 2 ---
+Aluminio
+Fecha de elaboración
+REF PERALM111
+03 06 20
+Fecha de revisión 30 10 20
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+RECOMENDACIONES DE INSTALACIÓN
+La pestaña que sobre sale del perfil permite soportar entrepaños en tablero de 15mm y 18mm
+de espesor. El perfil se debe instalar al lado largo del mueble para que las pestañas internas no 
+se estrellen.
+Fijación por medio de conectores multidireccionales, realizar perforación al perfil de 4mm de
+diámetro a 18mm de la punta del perfil hacia dentro. Esta perforación se debe realizar a los 
+extremos del perfil a conectar, por lo tanto es necesario sujetar el perfil por cada vía que tenga
+el mueble.
+Si no se desea utilizar tornillos para la fijación del conector y el perfil se puede utilizar el pegante 
+en poliuretano PU montaje, se debe dejar curar el pegante 12 horas (Tener presente que la 
+estructura no se puede desarmar después de pegada con el PU montaje). Esta aplicación es
+para muebles que van soportados al piso y no superan 1.20m de alto.
+Se debe instalar un conector cada 1.20m en el mueble, para mejorar su estructura.
+       
+========================================
+FILE: Referencias\PERALM112.pdf
+--- PAGE 1 ---
+Aluminio
+Fecha de elaboración
+REF PERALM112
+Espesor paredes 
+principales
+Medida tolerancia
+Ancho interno
+Ancho Total
+Altura Total
+Altura Pestaña sujeción
+Ancho alojamiento 
+empaque 
+Altura interna
+Tipo de acabado
+1.95 0.15
+27.6 0.3
+20 0.23
+16.10 0.23
+16.10 0.23
+7.6 0.23
+6.1
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+Suministro: 1 Unidad
+6
+2
+3
+1
+4
+3
+5
+2
+1
+03 06 20
+Medidas mm
+Negro mate 
+satinado  80µ
+Perfil cubo modular soporte vidrio.
+Largo pestaña 10.8
+5
+4
+6
+0.23
+0.5
+Largo total 3050 0.5
+7
+8
+7
+Fecha de revisión 30 10 20
+--- PAGE 2 ---
+Aluminio
+Fecha de elaboración
+REF PERALM112
+03 06 20
+Fecha de revisión 30 10 20
+(Medidas de referencia para su instalación. Se puede generar cambios a la información publicada en 
+este documento sin previo aviso)
+RECOMENDACIONES DE INSTALACIÓN
+Tiene una pestaña en forma de “U” que aloja el empaque ref.Emplam112 para soportar vidrios de
+6 mm de espesor, este vidrio se recomienda que sea templado y que sus bordes estén pulidos y
+brillados para brindar seguridad en el mueble ensamblado. El perfil se debe instalar al lado largo 
+del mueble para que las pestañas internas no se estrellen.
+Fijación por medio de conectores multidireccionales, realizar perforación al perfil de 4mm de 
+diámetro a 18mm de la punta del perfil hacia dentro. Esta perforación se debe realizar a los
+extremos del perfil a conectar, por lo tanto es necesario sujetar el perfil por cada vía que tenga 
+el mueble.
+Si no se desea utilizar tornillos para la fijación del conector y el perfil se puede utilizar el pegante 
+en poliuretano PU montaje, se debe dejar curar el pegante 12 horas (Tener presente que la 
+estructura no se puede desarmar después de pegada con el PU montaje). Esta aplicación es 
+para muebles que van soportados al piso y no superan 1.20m de alto.
+Se debe instalar un conector cada 1.20m en el mueble, para mejorar su estructura.

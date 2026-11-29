@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Despiece y Presupuesto - Bônuit Cubocon</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f4f6f9;
+      color: #0f172a;
+      padding: 18px 20px;
+      font-size: 13px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .title-block h1 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .title-block .sub {
+      font-size: 12px;
+      color: #64748b;
+      margin-top: 2px;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      padding: 7px 13px;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #1e293b;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .btn:hover { background: #f1f5f9; border-color: #94a3b8; }
+    .btn-primary {
+      background: #059669;
+      border-color: #059669;
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: #047857; border-color: #047857; }
+    .btn-accent {
+      background: #d97706;
+      border-color: #d97706;
+      color: #ffffff;
+    }
+    .btn-accent:hover { background: #b45309; border-color: #b45309; }
+    .btn-info {
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 700;
+      color: #475569;
+    }
+
+    .notice {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 4px solid #d97706;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      color: #451a03;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 14px 0 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    th, td {
+      padding: 9px 11px;
+      text-align: left;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    th {
+      background: #f8fafc;
+      color: #475569;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    td.num, th.num { text-align: right; }
+    td.center, th.center { text-align: center; }
+    tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: #f8fafc; }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .badge-perfil { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
+    .badge-conector { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; }
+
+    .detail-sub {
+      display: block;
+      font-size: 11px;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    .total-bar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 16px;
+      background: #ecfdf5;
+      border: 1.5px solid #10b981;
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+    }
+    .total-bar .lbl { font-size: 13px; color: #065f46; font-weight: 700; }
+    .total-bar .val { font-size: 20px; font-weight: 800; color: #047857; }
+
+    .empty-state {
+      text-align: center;
+      padding: 32px 16px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      color: #64748b;
+      margin-bottom: 16px;
+    }
+
+    #panel-precios { display: none; }
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .price-item {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .price-item label {
+      font-size: 12px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .price-item span {
+      font-size: 11px;
+      color: #64748b;
+    }
+    .price-item input {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 6px 8px;
+      color: #0f172a;
+      font-size: 13px;
+      width: 100%;
+      text-align: right;
+    }
+    .price-item input:focus {
+      outline: none;
+      border-color: #059669;
+      background: #ffffff;
+    }
+
+    /* Modal Información */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.35);
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+    }
+    .modal-box {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 20px 24px;
+      max-width: 360px;
+      width: 90%;
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.18);
+      text-align: center;
+    }
+    .modal-box h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+    .modal-box .ver {
+      font-size: 12px;
+      color: #64748b;
+      margin-bottom: 12px;
+    }
+    .modal-box .credits {
+      font-size: 13px;
+      color: #334155;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="title-block">
+      <h1>Despiece y Presupuesto Bônuit</h1>
+      <div class="sub" id="modelo-info">Cargando modelo...</div>
+    </div>
+    <div class="actions">
+      <button class="btn" id="btn-refresh" onclick="solicitarDatos()">↻ Actualizar</button>
+      <button class="btn btn-accent" id="btn-toggle-precios" onclick="togglePrecios()">⚙ Configurar Precios</button>
+      <button class="btn btn-primary" onclick="exportarCsv()">⬇ Exportar CSV</button>
+      <button class="btn btn-info" title="Información" onclick="abrirInfo()">ⓘ</button>
+    </div>
+  </div>
+
+  <div id="vista-bom">
+    <div class="notice">
+      <strong>Nota:</strong> se descuenta 3mm de pérdida por corte a cada tramo.
+    </div>
+
+    <div class="section-title">
+      <span>1. Resumen para Tienda y Presupuesto</span>
+    </div>
+
+    <div id="contenedor-tabla-compra"></div>
+
+    <div class="total-bar" id="barra-total" style="display:none;">
+      <span class="lbl">TOTAL ESTIMADO PRESUPUESTO:</span>
+      <span class="val" id="total-general">$ 0</span>
+    </div>
+
+    <div class="section-title">
+      <span>2. Lista de Cortes para Taller (Perfiles)</span>
+    </div>
+    <div id="contenedor-cortes"></div>
+  </div>
+
+  <div id="panel-precios">
+    <div class="price-grid" id="grid-precios"></div>
+    <div style="display:flex; justify-content:flex-end; gap:10px;">
+      <button class="btn" onclick="togglePrecios()">Cancelar</button>
+      <button class="btn btn-primary" onclick="guardarPrecios()">Guardar</button>
+    </div>
+  </div>
+
+  <!-- MODAL DE INFORMACIÓN -->
+  <div class="modal-backdrop" id="modal-info" onclick="cerrarInfo(event)">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <h2>Bônuit Cubocon</h2>
+      <div class="ver">v0.2.0</div>
+      <div class="credits">
+        Diseñado por <strong>By WorkApp 360</strong> &amp; <strong>Antigravity AI</strong>
+      </div>
+      <button class="btn btn-primary" style="width:100%;" onclick="cerrarInfo()">Cerrar</button>
+    </div>
+  </div>
+
+  <script>
+    let currentData = null;
+    let mostrandoPrecios = false;
+
+    function fmtMoney(val) {
+      const n = Number(val || 0);
+      return "$ " + n.toLocaleString("es-CO", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+    }
+
+    function solicitarDatos() {
+      if (window.sketchup && window.sketchup.solicitar_datos) {
+        window.sketchup.solicitar_datos();
+      }
+    }
+
+    function exportarCsv() {
+      if (window.sketchup && window.sketchup.exportar_csv) {
+        window.sketchup.exportar_csv();
+      }
+    }
+
+    function abrirInfo() {
+      document.getElementById("modal-info").style.display = "flex";
+    }
+
+    function cerrarInfo() {
+      document.getElementById("modal-info").style.display = "none";
+    }
+
+    function togglePrecios() {
+      mostrandoPrecios = !mostrandoPrecios;
+      document.getElementById("vista-bom").style.display = mostrandoPrecios ? "none" : "block";
+      document.getElementById("panel-precios").style.display = mostrandoPrecios ? "block" : "none";
+      document.getElementById("btn-toggle-precios").textContent = mostrandoPrecios ? "← Volver al Presupuesto" : "⚙ Configurar Precios";
+    }
+
+    function guardarPrecios() {
+      const inputs = document.querySelectorAll("#grid-precios input[data-ref]");
+      const payload = {};
+      inputs.forEach(inp => {
+        payload[inp.dataset.ref] = parseFloat(inp.value) || 0;
+      });
+      mostrandoPrecios = false;
+      document.getElementById("vista-bom").style.display = "block";
+      document.getElementById("panel-precios").style.display = "none";
+      document.getElementById("btn-toggle-precios").textContent = "⚙ Configurar Precios";
+
+      if (window.sketchup && window.sketchup.guardar_precios) {
+        window.sketchup.guardar_precios(JSON.stringify(payload));
+      }
+    }
+
+    window.renderBomData = function(data) {
+      currentData = data;
+      document.getElementById("modelo-info").textContent = "Modelo activo: " + (data.modelo || "Sin título");
+
+      const contCompra = document.getElementById("contenedor-tabla-compra");
+      const barraTotal = document.getElementById("barra-total");
+
+      if (!data.items_compra || data.items_compra.length === 0) {
+        contCompra.innerHTML = '<div class="empty-state">No se encontraron perfiles ni conectores Bônuit en el modelo actual.<br>Inserta componentes usando el Botón 1 y presiona <b>Actualizar</b>.</div>';
+        barraTotal.style.display = "none";
+      } else {
+        let html = `
+          <table>
+            <thead>
+              <tr>
+                <th>Referencia</th>
+                <th>Descripción</th>
+                <th class="center">Cant.</th>
+                <th>Unidad</th>
+                <th class="num">Precio Unit.</th>
+                <th class="num">Subtotal</th>
+              </tr>
+            </thead>
+            <tbody>
+        `;
+        data.items_compra.forEach(it => {
+          const badgeCls = it.categoria === "Perfil" ? "badge-perfil" : "badge-conector";
+          const alerta3m = it.exceden_3m > 0
+            ? `<span class="detail-sub" style="color:#dc2626;">⚠ ${it.exceden_3m} tramo(s) superan 3.000 mm</span>`
+            : "";
+          html += `
+            <tr>
+              <td><span class="badge ${badgeCls}">${it.ref}</span></td>
+              <td>
+                <strong>${it.nombre}</strong>
+                <span class="detail-sub">${it.detalle}</span>
+                ${alerta3m}
+              </td>
+              <td class="center"><strong>${it.cantidad}</strong></td>
+              <td>${it.unidad}</td>
+              <td class="num">${fmtMoney(it.precio_unitario)}</td>
+              <td class="num"><strong>${fmtMoney(it.subtotal)}</strong></td>
+            </tr>
+          `;
+        });
+        html += "</tbody></table>";
+        contCompra.innerHTML = html;
+        barraTotal.style.display = "flex";
+        document.getElementById("total-general").textContent = fmtMoney(data.total_general);
+      }
+
+      const contCortes = document.getElementById("contenedor-cortes");
+      if (!data.cortes_taller || data.cortes_taller.length === 0) {
+        contCortes.innerHTML = '<div class="empty-state" style="padding:18px;">Sin cortes de perfiles registrados.</div>';
+      } else {
+        let htmlC = `
+          <table>
+            <thead>
+              <tr>
+                <th>Referencia</th>
+                <th class="num">Largo Neto (mm)</th>
+                <th class="num">Consumo con Corte (+3 mm)</th>
+                <th class="center">Cantidad de Piezas</th>
+              </tr>
+            </thead>
+            <tbody>
+        `;
+        data.cortes_taller.forEach(c => {
+          htmlC += `
+            <tr>
+              <td><span class="badge badge-perfil">${c.ref}</span></td>
+              <td class="num"><strong>${c.largo_mm} mm</strong></td>
+              <td class="num">${c.largo_con_kerf_mm} mm</td>
+              <td class="center"><strong>${c.cantidad}</strong></td>
+            </tr>
+          `;
+        });
+        htmlC += "</tbody></table>";
+        contCortes.innerHTML = htmlC;
+      }
+
+      const gridPrecios = document.getElementById("grid-precios");
+      const refsOrden = [
+        "PERALM110", "PERALM111", "PERALM112",
+        "CUBOCON1", "CUBOCON2", "CUBOCON3", "CUBOCON4",
+        "CUBOCON5", "CUBOCON6", "CUBOCON7", "CUBOCON8", "CUBOCON10"
+      ];
+      let htmlP = "";
+      refsOrden.forEach(ref => {
+        const nombre = (data.catalogo && data.catalogo[ref]) || ref;
+        const val = (data.precios && data.precios[ref]) || 0;
+        const unidadTxt = ref.startsWith("PERALM") ? "Precio por barra de 3 metros" : "Precio por unidad";
+        htmlP += `
+          <div class="price-item">
+            <label>${ref}</label>
+            <span>${nombre} (${unidadTxt})</span>
+            <input type="number" min="0" step="any" data-ref="${ref}" value="${val}" />
+          </div>
+        `;
+      });
+      gridPrecios.innerHTML = htmlP;
+    };
+
+    window.addEventListener("DOMContentLoaded", solicitarDatos);
+  </script>
+</body>
+</html>
